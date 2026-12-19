@@ -133,6 +133,8 @@ IMPORANT NOTE: Please refer to the "Steps" section, which is followed after this
 
 <img width="1920" height="1200" alt="Screenshot (6849)" src="https://github.com/user-attachments/assets/cc18ff5c-968c-470e-8e4f-f93e3f972e64" />
 
+<img width="1920" height="1200" alt="Screenshot (6853)" src="https://github.com/user-attachments/assets/95670782-2064-4c35-9811-14cc35828762" />
+
 <img width="1920" height="1200" alt="Screenshot (6850)" src="https://github.com/user-attachments/assets/8108823f-3f3a-4e89-afd8-70bba239635d" />
 
 <img width="1920" height="1200" alt="Screenshot (6851)" src="https://github.com/user-attachments/assets/d42e307b-3992-4b47-b4ab-545296517491" />
